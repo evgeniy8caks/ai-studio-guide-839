@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://evgeniy8caks.github.io/ai-studio-guide-839/sitemap.xml
